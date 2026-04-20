@@ -1,0 +1,129 @@
+{
+    "balance": 0.0,
+    "2026-02-13": {
+        "tokens_in": 213920,
+        "tokens_out": 186802,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-02-14": {
+        "tokens_in": 118634,
+        "tokens_out": 102068,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-02-18": {
+        "tokens_in": 4261,
+        "tokens_out": 12691,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-02-20": {
+        "tokens_in": 720713,
+        "tokens_out": 215656,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-02-23": {
+        "tokens_in": 407316,
+        "tokens_out": 101971,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-02-24": {
+        "tokens_in": 399162,
+        "tokens_out": 222053,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-02-25": {
+        "tokens_in": 595256,
+        "tokens_out": 220656,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-02-26": {
+        "tokens_in": 154070,
+        "tokens_out": 72274,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-02-27": {
+        "tokens_in": 152219,
+        "tokens_out": 73848,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-03-02": {
+        "tokens_in": 563905,
+        "tokens_out": 209774,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-03-03": {
+        "tokens_in": 154968,
+        "tokens_out": 57347,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-03-04": {
+        "tokens_in": 61932,
+        "tokens_out": 25555,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-03-05": {
+        "tokens_in": 618765,
+        "tokens_out": 220836,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-03-10": {
+        "tokens_in": 666482,
+        "tokens_out": 291540,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-03-21": {
+        "tokens_in": 314262,
+        "tokens_out": 116745,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-03-22": {
+        "tokens_in": 74601,
+        "tokens_out": 84501,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-04-11": {
+        "tokens_in": 218881,
+        "tokens_out": 330430,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-04-12": {
+        "tokens_in": 17943,
+        "tokens_out": 33896,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-04-13": {
+        "tokens_in": 76011,
+        "tokens_out": 184708,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-04-15": {
+        "tokens_in": 43009,
+        "tokens_out": 46140,
+        "images": 0,
+        "cost": 0.0
+    },
+    "2026-04-16": {
+        "tokens_in": 31129,
+        "tokens_out": 38310,
+        "images": 0,
+        "cost": 0.0
+    }
+}
